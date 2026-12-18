@@ -6341,3 +6341,15 @@ abstract = {In multiple-input and multiple-output (MIMO) systems, the maximum li
     keywords = {Optimisation, Applied, Circuit Extraction, Machine Learning, Clifford+T},
     abstract = {Quantum circuit optimization is essential for practical implementation of quantum algorithms on physical platforms and ZX-calculus offers a flexible language for circuit simplification through rewriting the diagram sequentially. However, circuit extraction from an arbitrary diagram remains a major obstacle to applying ZX-calculus to circuit optimization. To address this bottleneck, we trained an agent called extractor to extract quantum circuits from ZX-diagrams. By integrating it into the training process of another agent (optimizer), we realize an end-to-end machine learning workflow in the sense that the whole rewriting process is controlled by models without heuristic strategies designed by human. Moreover, we introduce a tunable normalized objective that further enables policies with different priorities among T, two-qubit, and total-gate reduction. Numerical experiments show that the learned optimizer outperforms classical algorithms in PyZX library in mean two-qubit and total-gate reduction on Clifford circuits, while on Clifford+T circuits it maintains competitive T reduction while substantially improving two-qubit and total-gate reduction behavior.}
 }
+
+@article{cercelescu2026polynomialtime,
+    author = {Cercelescu, Serban and Koch, Mark and Pesah, Arthur},
+    title = {{Polynomial-time simulation of non-Clifford quantum error correction}},
+    year = {2026},
+    journal = {arXiv preprint arXiv:2610.06811},
+    urldate = {2026-10-05},
+    link = {https://arxiv.org/abs/2610.06811},
+    video = {https://www.youtube.com/watch?v=fVvWLb6tvUM},
+    keywords = {Classical Simulation, Error Correcting Codes, Clifford+T},
+    abstract = {We show that every intermediate state of a broad class of non-Clifford quantum error-correction circuits is a third-order phase-polynomial state, even under stochastic Pauli noise. The class includes magic state distillation and cultivation, code switching and gauge fixing, transversal non-Clifford gates with syndrome extraction, and injection of diagonal magic states. Third-order phase-polynomial states strictly generalize stabilizer states, and we prove that they are exactly the stabilizer states of the diagonal-Clifford-and-Pauli (DCP) stabilizer formalism that we introduce. We characterize these states and show that their representations can be updated in polynomial time. This yields an exact polynomial-time simulation algorithm for these circuits and, more broadly, a framework for reasoning about their internal states and about magic states in general. We provide an open-source implementation, merlin, and benchmark it against existing non-Clifford simulators on distillation, cultivation, and code switching circuits. The benchmarks demonstrate improved runtime and memory scaling as the number of logical outputs grows in Bravyi-Haah distillation, and simulation of a code switching circuit beyond the reach of all other tested simulators.}
+}
