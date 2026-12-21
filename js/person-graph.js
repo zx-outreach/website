@@ -137,6 +137,7 @@ var start = function () {
   addNode(114,"Harry Stoltz", "person")
   addNode(115,"Marcin Szyniszewski", "person")
   addNode(116,"Yi-Yu Lin", "person")
+  addNode(117,"Ioana Moflic", "person")
   addLink(0,10,0.225000)
   addLink(0,8,0.600000)
   addLink(0,21,0.225000)
@@ -415,6 +416,7 @@ var start = function () {
   addLink(41,42,0.225000)
   addLink(42,0,0.225000)
   addLink(42,41,0.225000)
+  addLink(43,117,0.350000)
   addLink(44,9,0.600000)
   addLink(44,14,0.350000)
   addLink(44,59,0.350000)
@@ -671,6 +673,7 @@ var start = function () {
   addLink(115,44,0.225000)
   addLink(115,8,0.225000)
   addLink(116,70,0.225000)
+  addLink(117,43,0.350000)
 
 
   // Event handling
