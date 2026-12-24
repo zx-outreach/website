@@ -6398,3 +6398,14 @@ abstract = {In multiple-input and multiple-output (MIMO) systems, the maximum li
     keywords = {Optimisation, PyZX, Surface code, Lattice Surgery, Automation, ZX-calculus},
     abstract = {Lattice surgery, the leading approach to fault-tolerant computation on surface codes, is naturally expressed by ZX diagrams, which makes ZX simplification a candidate first stage of lattice-surgery compilation. We present PandoraZX, which stores ZX diagrams in a relational database and implements the full\_reduce routine of PyZX as set-based SQL procedures with candidate selection inside the queries. On circuits with up to 250,000 gates, PandoraZX is up to $176\times$ faster than PyZX, is faster than QuiZX (written in Rust) on the largest adder, multiplier and IQP circuits, and produces the fewest edges on all but one circuit. On circuits with up to 200 qubits, when compiled with TopoLS, the space-time volumes resulting from PandoraZX are smaller than the ones from PyZX (14 out of 18 circuits) and from QuiZX (12 out of 17). The source code is open sourced at https://github.com/ioanamoflic/pandora/tree/pandorazx}
 }
+
+@article{kim2026spiderls:,
+    author = {Kim, Hyungseok and Lee, Changheon and Kim, Seungjik and Jang, Enhyeok and Kim, Youngmin and Choi, Seungwoo and Lee, Hanbit and Pyun, Sungho and Woo Ro, Won},
+    title = {{SpiderLS: Leveraging Full ZX Reduction for Lattice Surgery Compilation}},
+    year = {2026},
+    journal = {arXiv preprint arXiv:2608.30228},
+    urldate = {2026-08-31},
+    link = {https://arxiv.org/abs/2608.30228},
+    keywords = {Lattice Surgery, Optimisation, Automation, PyZX, Surface Code, Applied},
+    abstract = {Lattice surgery compilation plays a central role in translating fault-tolerant quantum programs into efficient surface code realizations, where both spatial and temporal resources directly determine the cost of execution. Recent work has demonstrated the benefits of using ZX-diagrams as an intermediate representation for lattice surgery compilation, enabling semantics-preserving transformations that reduce spacetime cost. However, existing compilation restricts ZX reduction to preserve diagram structures that can be directly embedded as lattice surgery junctions. We present SpiderLS, which extends prior approach by leveraging full ZX reduction. To translate the resulting diagram into executable lattice surgery operations, SpiderLS applies a sequence of compiler passes that derives an execution order, generates target code by grouping compatible interactions into multi-target operations, and lowers the target code to Pauli-product measurements. The resulting explicit patch and Pauli-boundary requirements guide logical scheduling and structure-aware spacetime routing. Across representative algorithmic and random workloads, SpiderLS achieves average reductions of 49.2% in spacetime volume and 99.8% in compilation time compared with the prior ZX-based compiler.}
+}
